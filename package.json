@@ -7,7 +7,7 @@
     "lib": "lib"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "echo W10-SCHED-MARKER repo=$GITHUB_REPOSITORY event=$GITHUB_EVENT_NAME sha=$GITHUB_SHA; date -u"
   },
   "author": "github/9xN",
   "license": "AGPL-3.0"
